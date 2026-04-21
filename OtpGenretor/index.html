@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+      .customImg{
+        height: 200px;
+      }
+      .customInput{
+        width: 30px;
+        margin: 3px;
+        
+      }
+      .kg-btn{
+        width: 100%;
+      }
+      .customW{
+        width: 300px
+      }
+      .heading{
+        font-family: 'Caveat', cursive;
+        color: #1f3a8a;
+        color: navy;
+color: #2c3e90;
+color: #1a237e;
+      }
+
+      .customFont{
+        font-size: 70px;
+      }
+    </style>
+</head>
+
+<body class="bg-info">
+
+  <div class="container mt-5">
+    <div class="row text-center">
+      <div class="col bg-light mt-5 p-4 border rounded customW">
+       <img src="./download.webp" class="customImg" alt="">
+       <h2 class="mt-2 heading">Verification code</h2>
+       <p class="mt-2 text-secondary  ">we have sent a verification code to your registerd mobile number</p>
+       <input type="text" class="customInput" id="Input1" oninput="OnInputNext('Input2')"><input type="text" id="Input2"class="customInput"  oninput="OnInputNext('Input3')"><input type="text" id="Input3" class="customInput"  oninput="OnInputNext('Input4')"><input type="text" id="Input4" class="customInput"  oninput="OnInputNext('btn')">
+      
+       <br>
+       <button class="btn btn-info mt-4 kg-btn" id="btn" onclick="Verify()">Verification</button>
+     </div>
+     <div class="col-6 mt-5 p-5">
+      <h1 class="text-start text-light customFont">OTP <br> VERIFICATION  <br> FORM</h1>
+     </div>
+    </div>
+  </div>
+
+  <button class="btn btn-success position-fixed bottom-0 start-0 " onclick="GenrateOtp()">Genrate Otp</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    <script src="./app.js"></script>
+</body>
+
+</html>
